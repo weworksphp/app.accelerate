@@ -1,0 +1,239 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>aXcelerate | Certificate Validation</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link type="text/css" rel="stylesheet" href="/Assets/iconFont/styles.css" />
+<link type="text/css" rel="stylesheet" href="/Assets/Styles/lmsnow-refresh.css?ver=2021.03.18" />
+<link rel="shortcut icon" href="/images/favicons/prod-favicon.png?v=1.1">
+<style>
+.validationPageContainer {
+width: 800px;
+}
+.noData {
+font-style: italic;
+margin-top: 10px;
+}
+.btnValidate , .v-value, .v-label {
+font-size: 14px;
+line-height: 16px;
+text-align: left;
+}
+.v-value {
+Padding: 0px 0px 16px 0px;
+}
+.btnValidate {
+margin: 0px 30px 25px 0px;
+}
+.btnValidate i {
+padding-right: 10px;
+}
+.messageError {
+margin:auto;
+}
+.image-center {
+padding: 0px 10px;
+}
+.messageSuccess {
+margin-bottom: 20px;
+width: 70%;
+}
+.pcode {
+vertical-align:top;
+font-weight: 400;
+font-size: 14px;
+color: #334352;
+text-align: left;
+}
+.cust_fileds {
+background-color: #F2F5F7;
+border-radius: 5px;
+width: 100%
+}
+.cust_fileds .v-value {
+padding: 4px;
+}
+.validationPageContent {
+overflow: auto;
+display: flex;
+flex-wrap: wrap;
+}
+.column1 {
+flex: 1;
+order: 1;
+}
+.column2 {
+flex: 1;
+order: 2;
+}
+.certificateTr {
+text-align: center;
+border: 1px solid #d7d7d7;
+border-radius: 8px;
+width: 70%;
+background: white;
+background-image: none;
+display: none;
+}
+@media screen and (max-width: 600px) {
+.validationPageContainer {
+width: 90%;
+}
+.validationPageContent, .certificateTr {
+display: block;
+}
+.messageSuccess, .certificateTr {
+width: 85%;
+}
+.column1 {
+width: 100%;
+}
+.column2 {
+display: none;
+}
+}
+</style>
+</head>
+<body>
+<div class="validationPageContainer" data-rsn="">
+<div class="validationPageContent">
+<div class="column1">
+<table style="width: 98%;">
+<tr>
+<td>
+<button id="back" onclick="location.href='/public/certValidation/validateCert.cfm?';" class="btnValidate"><i class="icon-arrow-left"></i>Validate Another Certificate</button>
+</td>
+</tr>
+<tr>
+<td>
+<div class="messageSuccess" >
+<span class="v-value">Certificate successfully validated</span>
+</div>
+</td>
+</tr>
+<tr>
+<td>
+<img class="image-center logo" src="" />
+</td>
+</tr>
+<tr>
+<td>
+<div class="messageInfo certificateTr">
+<object data="certValidationPDF.cfm?cid=14131294&aid=9113892&lid=66677875#toolbar=0" type="application/pdf" width="100%" height="650">
+<a href="certValidationPDF.cfm?cid=14131294&aid=9113892&lid=66677875#toolbar=0" target="_blank">Preview Certificate</a>
+</object>
+</div>
+</td>
+</tr>
+<tr>
+<td class="v-label">Award Recipient</td>
+</tr>
+<tr>
+<td class="v-value">Cynthia Jepkoech Kibet</td>
+</tr>
+<tr>
+<td class="v-label">Award Type</td>
+</tr>
+<tr>
+<td class="v-value">
+Qualification
+</td>
+</tr>
+<tr>
+<td class="v-label">Award</td>
+</tr>
+<tr>
+<td class="v-value">
+CHC43115 - Certificate IV in Disability 
+</td>
+</tr>
+<tr>
+<td class="v-label">Award Issuer</td>
+</tr>
+<tr>
+<td class="v-value">
+Australian Institute of Business and Innovation Pty Ltd (RTO ID: 41585)
+</td>
+</tr>
+<tr>
+<td class="v-label">Date Completed</td>
+</tr>
+<tr>
+<td class="v-value">
+12/08/2024
+</td>
+</tr>
+</table>
+</div>
+<div class="column2">
+<object data="certValidationPDF.cfm?cid=14131294&aid=9113892&lid=66677875#toolbar=0" type="application/pdf" width="100%" height="650">
+<a href="certValidationPDF.cfm?cid=14131294&aid=9113892&lid=66677875#toolbar=0" target="_blank">Preview Certificate</a>
+</object>
+</div>
+</div>
+</div>
+</body>
+</html>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1WGT4HTJ23"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-1WGT4HTJ23');
+</script>
+<script>
+let op_pageViewEvent = {
+"pageId":"/public/certValidation/certValidationResult.cfm",
+"pageTags":["ax-core"],
+"pageAttributes": {
+"ax_executionTime": 578,
+"ax_module": "ax-core",
+"ax_requestTime": 0,
+"ax_shard":"",
+"ax_tenantId": "0",
+"ax_TTFB": 0,
+}
+};
+let op_performanceTiming = window.performance.timing;
+if(op_performanceTiming) {
+op_pageViewEvent.pageAttributes.ax_requestTime = op_performanceTiming.responseStart - op_performanceTiming.requestStart;
+op_pageViewEvent.pageAttributes.ax_TTFB = op_performanceTiming.responseStart - op_performanceTiming.navigationStart;
+}
+(function(n,i,v,r,s,c,x,z){x=window.AwsRumClient={q:[],n:n,i:i,v:v,r:r,c:c};window[n]=function(c,p){x.q.push({c:c,p:p});};z=document.createElement('script');z.async=true;z.src=s;document.head.insertBefore(z,document.head.getElementsByTagName('script')[0]);})(
+'cwr',
+'4ba4c84d-af82-4f11-8ff2-aa1f80e6e3d6',
+'1.0.0',
+'ap-southeast-2',
+'https://client.rum.us-east-1.amazonaws.com/1.18.0/cwr.js',
+{
+sessionSampleRate: 0.05,
+identityPoolId: "ap-southeast-2:810411bd-f070-4873-bd65-64cc46c66299",
+endpoint: "https://dataplane.rum.ap-southeast-2.amazonaws.com",
+telemetries: [
+[
+"performance",
+{
+ignore:(entry)=>{
+// Blocking resources due to the overly large amount of them.
+return entry.entryType ==="resource"
+}
+}
+],
+"errors",
+[
+"http",
+{
+recordAllRequests: true,
+urlsToExclude: [/\S*amplitude\S*/,/\S*sentry\.axcelerate\S*/ ]
+}
+]
+],
+allowCookies: false,
+enableXRay: true,
+disableAutoPageView:true
+}
+);
+cwr('recordPageView',op_pageViewEvent);
+</script>
